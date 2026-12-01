@@ -14,7 +14,7 @@ module.exports.config = {
     name: "joinNoti",
     eventType: ["log:subscribe"],
     version: "2.7.0",
-    credits: "SHAHADAT SAHU",
+    credits: "Misu",
     description: "Bot join notification with Canvas banner",
     dependencies: {
         axios: "",
