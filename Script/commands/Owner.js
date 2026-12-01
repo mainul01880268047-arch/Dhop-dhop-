@@ -6,7 +6,7 @@ module.exports.config = {
   aliases: ["ownerinfo", "owners"],
   version: "1.0.1",
   hasPermssion: 0,
-  credits: "misu",
+  credits: "SHAHADAT SAHU",
   description: "Show Owner Info with random photo",
   commandCategory: "Information",
   usages: "owner",
