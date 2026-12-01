@@ -22,7 +22,7 @@ module.exports.config = {
     "log:thread-color"
   ],
   version: "4.0.0",
-  credits: "SHAHADAT SAHU",
+  credits: "misuu bot",
   description: "group update notification",
   envConfig: {
     sendNoti: true,
@@ -50,7 +50,7 @@ function loadBannerFont() {
       registerFont(
         FONT_PATH,
         {
-          family: "SahuPremium"
+          family: "misudhop"
         }
       );
     }
